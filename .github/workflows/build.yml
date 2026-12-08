@@ -76,7 +76,7 @@ jobs:
           sudo podman run --rm -i --privileged \
             -v /var/lib/containers/storage:/var/lib/containers/storage \
             -v $(pwd)/output:/output \
-            quay.io/centos-bootc/bootc-image-builder:latest \
+            ghcr.io/osbuild/bootc-image-builder:latest \
             --type anaconda-iso \
             --rootfs ext4 \
             "$IMAGE_TAG"
